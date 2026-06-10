@@ -1,0 +1,12 @@
+# Python virtual environment
+venv_idv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model weights (opcional, mas recomendado ignorar se já estiverem em pastas globais)
+# .deepface/
+# .easyocr/
